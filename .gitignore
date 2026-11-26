@@ -27,3 +27,6 @@ Thumbs.db
 .eslintcache
 .vite/
 
+
+# Local synchronization checkout
+.repo-sync/
